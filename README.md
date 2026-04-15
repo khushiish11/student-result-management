@@ -36,3 +36,23 @@ JavaScript (ES6+): Handles dynamic UI updates, form validations, and asynchronou
 Prerequisites Node.js installed on your machine.
 
 A modern web browser.
+
+Clone the repository
+git clone https://github.com/khushiish11/Student-Management-System.git
+
+Navigate into the project folder
+cd Student-Management-System
+
+Install required dependencies
+npm install Running the App Bash
+
+Start the development server
+npm start 📂 Key Project Modules /studentresult: Contains the core logic for calculating and displaying academic results.
+
+/node_modules: Storage for all project dependencies managed by npm.
+
+package.json: Defines project scripts and metadata.
+
+Note: Ensure you have configured your environment variables if your project connects to a specific database for student records.
+
+👤 Author Khushi Sharma GitHub Profile
